@@ -8,7 +8,7 @@ Support teams often struggle to keep FAQs in sync with documentation. Using a ge
 
 ## Installation
 
-`pip install faq-from-docs`
+Not published to PyPI yet. Install it from GitHub: `pip install "git+https://github.com/Trysac/u117-faq-from-docs"`
 
 ## Usage
 
